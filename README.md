@@ -8,9 +8,9 @@ A comparative study of TF-IDF and CamemBERT for classifying French *professions 
 |---|---|---|---|
 | TF-IDF + LR | Full text | 0.94 | 0.93 |
 | TF-IDF + LR | 1500 chars | 0.90 | 0.87 |
-| CamemBERT | 1500 chars | 0.91 | — |
+| CamemBERT | 1500 chars | 0.91 | 0.91 |
 | TF-IDF + LR | Masked 1500 chars | 0.86 | 0.82 |
-| CamemBERT | Masked 1500 chars | 0.90 | — |
+| CamemBERT | Masked 1500 chars | 0.90 | 0.90 |
 
 
 ## Data
