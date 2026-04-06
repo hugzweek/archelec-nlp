@@ -1,0 +1,33 @@
+# Data (too large for git — see README for download instructions)
+data/
+*.csv
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Claude Code
+.claude/
+
+# Report (PDF will be added manually)
+report.tex
+report.md
+neurips_2024.sty
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz

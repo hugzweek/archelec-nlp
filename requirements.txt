@@ -1,0 +1,8 @@
+pandas
+requests
+scikit-learn
+seaborn
+matplotlib
+tqdm
+transformers
+torch
