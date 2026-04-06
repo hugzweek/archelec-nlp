@@ -33,7 +33,7 @@ CamemBERT fine-tuning requires a GPU. The notebook auto-detects CUDA, Apple Sili
 
 ```
 archelec_classification.ipynb   # Main notebook
-report.tex / report.md          # NeurIPS-format report
+report.pdf           # NeurIPS-format report
 figures/                        # Generated plots
 requirements.txt
 ```
